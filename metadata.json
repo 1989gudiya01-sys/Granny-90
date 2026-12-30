@@ -1,0 +1,6 @@
+{
+  "name": "Granny House: Spirit of the Underground",
+  "description": "3D first-person mobile & desktop horror escape game featuring PBR textures, dynamic horror audio, Day-1 Spider Mode, Shotgun combat, Underground Boss, Spirit Urn rescue, and 4 escape routes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
